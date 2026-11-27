@@ -1,4 +1,4 @@
-# Coding.github.io
+# CodingSCNG.github.io
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen)
 ![GitHub](https://img.shields.io/badge/Platform-GitHub-black?logo=github)
 ![Learning](https://img.shields.io/badge/Learning-Programming-blue)
